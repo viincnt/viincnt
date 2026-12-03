@@ -56,7 +56,7 @@ export default async function TermsPage() {
                 Intellectual property
               </h2>
               <p className="mt-2">
-                All text, design, and code on this site are the property of Vicente Matheus unless
+                All text, design, and code on this site are the property of Vincent Matthew unless
                 otherwise credited. The projects listed under "Selected Work" remain the property of
                 their respective owners.
               </p>

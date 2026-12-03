@@ -3,7 +3,7 @@ import { Geist, Geist_Mono, Newsreader } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 import { MotionProvider } from "@/components/motion";
-import { htmlLang, locales, ogLocale } from "@/i18n-config";
+import { defaultLocale, htmlLang, locales, ogLocale } from "@/i18n-config";
 import { getDictionary, getLocale } from "./dictionaries";
 import "../globals.css";
 
@@ -50,7 +50,7 @@ export async function generateMetadata(): Promise<Metadata> {
       canonical: `/${locale}`,
       languages: {
         ...Object.fromEntries(locales.map((l) => [htmlLang[l], `/${l}`])),
-        "x-default": "/",
+        "x-default": `/${defaultLocale}`,
       },
     },
     openGraph: {

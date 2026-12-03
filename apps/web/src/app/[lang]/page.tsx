@@ -12,10 +12,14 @@ import { getDictionary, getLocale } from "./dictionaries";
 
 const eyebrow = "font-mono text-[11px] uppercase tracking-[0.14em]";
 
-const person: WithContext<Person> = {
+const names = { en: "Vincent Matthew", fr: "Vincent Matthew", pt: "Vicente Matheus" } as const;
+
+const buildPerson = (locale: keyof typeof names): WithContext<Person> => ({
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Vicente Matheus",
+  "@id": "https://viincnt.com/#person",
+  name: names[locale],
+  alternateName: ["Vincent Matthew", "Vicente Matheus", "viincnt"].filter((n) => n !== names[locale]),
   url: "https://viincnt.com/en",
   jobTitle: "Product Engineer",
   email: "contact@viincnt.com",
@@ -25,13 +29,16 @@ const person: WithContext<Person> = {
     "https://www.linkedin.com/in/viincnt",
     "https://www.instagram.com/https_viincent",
   ],
-};
+});
 
 const website: WithContext<WebSite> = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": "https://viincnt.com/#website",
   name: "viincnt",
   url: "https://viincnt.com",
+  inLanguage: ["en", "pt-BR", "fr"],
+  author: { "@id": "https://viincnt.com/#person" },
 };
 
 export default async function Page() {
@@ -42,7 +49,7 @@ export default async function Page() {
     <div className="mx-auto w-full max-w-[640px] px-4 pb-8">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildPerson(locale)) }}
       />
       <script
         type="application/ld+json"

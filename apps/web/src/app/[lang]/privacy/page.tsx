@@ -37,7 +37,7 @@ export default async function PrivacyPage() {
           <h1 className="font-serif text-[2.5rem] leading-tight tracking-[-0.02em]">
             Privacy Policy
           </h1>
-          <p className="text-ink/45 mt-2 text-[13px]">Last updated: November 2026</p>
+          <p className="text-ink/45 mt-2 text-[13px]">Last updated: December 2026</p>
 
           <div className="text-ink/80 mt-8 space-y-7 text-[15px] leading-relaxed">
             <section>
@@ -77,6 +77,27 @@ export default async function PrivacyPage() {
                   Vercel's Analytics Privacy Policy
                 </a>
                 .
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-ink font-serif text-[1.4rem] leading-snug tracking-[-0.01em]">
+                Search Console
+              </h2>
+              <p className="mt-2">
+                The site owner uses{" "}
+                <a
+                  href="https://search.google.com/search-console/about"
+                  target="_blank"
+                  rel="noreferrer"
+                  className={`${focus} decoration-ink/30 hover:decoration-ink rounded underline underline-offset-2 transition-colors`}
+                >
+                  Google Search Console
+                </a>{" "}
+                to see how viincnt.com appears in Google Search (queries, impressions, clicks and
+                indexing status). Ownership is verified through a DNS record, so no script, cookie
+                or tracker is added to this site. The data comes from Google Search, not from your
+                visit to this site.
               </p>
             </section>
 

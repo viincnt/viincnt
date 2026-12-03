@@ -1,28 +1,24 @@
 import type { MetadataRoute } from "next";
-import { locales } from "@/i18n-config";
+import { defaultLocale, htmlLang, locales } from "@/i18n-config";
 
 const base = "https://viincnt.com";
+// Bump when page content actually changes; `new Date()` would re-stamp every URL on each build.
+const lastModified = new Date("2026-11-30");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const homePages = locales.map((locale) => ({
     url: `${base}/${locale}`,
-    lastModified: new Date(),
+    lastModified,
     changeFrequency: "monthly" as const,
     priority: locale === "en" ? 1 : 0.8,
     alternates: {
-      languages: Object.fromEntries(locales.map((l) => [l, `${base}/${l}`])),
+      languages: {
+        ...Object.fromEntries(locales.map((l) => [htmlLang[l], `${base}/${l}`])),
+        "x-default": `${base}/${defaultLocale}`,
+      },
     },
   }));
 
-  const legalPages = [
-    { path: "terms", priority: 0.3 },
-    { path: "privacy", priority: 0.3 },
-  ].map(({ path, priority }) => ({
-    url: `${base}/en/${path}`,
-    lastModified: new Date(),
-    changeFrequency: "yearly" as const,
-    priority,
-  }));
-
-  return [...homePages, ...legalPages];
+  // /terms and /privacy are `noindex`, so they stay out of the sitemap.
+  return homePages;
 }
