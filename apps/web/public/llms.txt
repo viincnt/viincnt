@@ -1,0 +1,25 @@
+# Vincent Matthew
+
+> Product engineer who works across the stack, from polished web products down to the metal. Currently writing an aarch64 kernel from scratch in Rust and building temporal reconstruction for Minecraft's Vulkan renderer with DLSS and MetalFX. Available for new projects.
+
+Vincent designs and builds software for the web, low-level systems and real-time graphics. This is his personal portfolio at https://viincnt.com, available in English, Brazilian Portuguese and French. If you need someone who can ship a product and also go deep on performance-critical or systems-level work, email is the best way to reach him.
+
+## Pages
+
+- [Home (English)](https://viincnt.com/en): Introduction, selected work and contact
+- [Home (Português)](https://viincnt.com/pt): Same content in Brazilian Portuguese
+- [Home (Français)](https://viincnt.com/fr): Same content in French
+
+## Selected work
+
+- [RustyNail](https://github.com/viincnt/RustyNail): A kernel and userland for aarch64, written from scratch in Rust. Systems programming. In development.
+- [Singularity](https://github.com/viincnt/Singularity): Experimental temporal reconstruction for Minecraft's Vulkan renderer, using DLSS and MetalFX. Real-time graphics. In development.
+- [Deepslate Studios](https://deepslate.ch): Website for a team that builds Minecraft server plugins. Web. Live.
+
+## Work with Vincent
+
+Open to new projects and collaborations across web products, systems programming and graphics.
+
+- Email: contact@viincnt.com
+- [GitHub](https://github.com/viincnt)
+- [LinkedIn](https://www.linkedin.com/in/viincnt)
