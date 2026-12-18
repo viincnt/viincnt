@@ -39,8 +39,15 @@
         "description": "Website for Deepslate Studios, a team that builds Minecraft server plugins.",
         "category": "Web",
         "status": "Live"
+      },
+      "silentium": {
+        "description": "A GPU-rendered terminal emulator in Rust. It runs your own shell and draws it with GPUI.",
+        "category": "Systems",
+        "status": "Stable"
       }
-    }
+    },
+    "all": "All projects",
+    "allHint": "Everything I’ve built, from kernels to websites."
   },
   "contact": {
     "label": "Contact",
@@ -57,5 +64,17 @@
     "title": "Page not found.",
     "body": "The address may be mistyped, or the page no longer exists.",
     "back": "Back to home"
+  },
+  "projects": {
+    "title": "All projects",
+    "description": "All projects by Vincent Matthew: systems, graphics and web.",
+    "label": "Projects",
+    "back": "Back",
+    "all": "All",
+    "placeholder": "Search projects…",
+    "searchLabel": "Search",
+    "empty": "No projects match your search.",
+    "clear": "Clear filters",
+    "filterLabel": "Filter by type"
   }
 }

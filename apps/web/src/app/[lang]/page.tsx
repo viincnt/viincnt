@@ -1,16 +1,18 @@
 import type { WithContext, Person, WebSite } from "schema-dts";
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowUpRight } from "@/components/icons";
 import { LiveDot, Pop, Reveal, Unveil } from "@/components/motion";
 import { Rich } from "@/components/rich";
 import { focus, SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { StickyHeader } from "@/components/sticky-header";
-import { email, projects, socials } from "@/content";
+import { ProjectCard, eyebrow } from "@/components/project-card";
+import { email, featuredIds, projects, socials } from "@/content";
 import avatar from "../../../public/viincnt-avatar.jpg";
 import landscape from "../../../public/hero-landscape.jpg";
 import { getDictionary, getLocale } from "./dictionaries";
 
-const eyebrow = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const featured = featuredIds.map((id) => projects.find((p) => p.id === id)!);
 
 const names = { en: "Vincent Matthew", fr: "Vincent Matthew", pt: "Vicente Matheus" } as const;
 
@@ -146,55 +148,47 @@ export default async function Page() {
                 {dict.work.label}
               </h2>
               <span className={`${eyebrow} text-ink/45`}>
-                {String(projects.length).padStart(2, "0")}
+                {String(featured.length).padStart(2, "0")}
               </span>
             </div>
             <p className="text-ink/60 mt-4 text-[15px]">{dict.work.intro}</p>
           </Reveal>
 
           <ol className="mt-6 grid grid-cols-1 gap-3">
-            {projects.map((project, index) => {
+            {featured.map((project, index) => {
               const item = dict.work.items[project.id];
               return (
                 <li key={project.id}>
-                  <Reveal delay={index * 0.06}>
-                    <a
-                      href={project.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      className={`${focus} group border-ink/10 bg-ink/[0.025] hover:border-ink/20 hover:bg-ink/[0.055] flex flex-col gap-4 rounded-[12px] border p-5 transition-[background-color,border-color] duration-300`}
-                    >
-                      <div className="flex items-start justify-between gap-4">
-                        <div className="flex items-baseline gap-2.5">
-                          <span className={`${eyebrow} text-clay-deep`}>
-                            {String(index + 1).padStart(2, "0")}
-                          </span>
-                          <h3 className="font-serif text-[1.5rem] leading-tight tracking-[-0.01em]">
-                            {project.name}
-                          </h3>
-                        </div>
-                        <span className="bg-ink text-paper group-hover:bg-clay-deep grid size-8 shrink-0 place-items-center rounded-[8px] transition-[background-color,rotate] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:rotate-45">
-                          <ArrowUpRight className="size-3.5" />
-                        </span>
-                      </div>
-                      <p className="text-ink/65 text-[14px] leading-relaxed text-pretty">
-                        {item.description}
-                      </p>
-                      <p
-                        className={`${eyebrow} border-ink/10 text-ink/60 inline-flex w-fit items-center gap-2 rounded-[6px] border px-2.5 py-1 text-[10px]`}
-                      >
-                        <span
-                          aria-hidden
-                          className={`size-1.5 rounded-full ${project.id === "deepslate" ? "bg-ink" : "bg-clay"}`}
-                        />
-                        {item.category} / {item.status}
-                      </p>
-                      <span className="sr-only">({dict.a11y.newTab})</span>
-                    </a>
-                  </Reveal>
+                  <ProjectCard
+                    index={index}
+                    name={project.name}
+                    href={project.href}
+                    description={item.description}
+                    category={item.category}
+                    status={item.status}
+                    newTab={dict.a11y.newTab}
+                  />
                 </li>
               );
             })}
+            <li>
+              <Reveal delay={featured.length * 0.06}>
+                <Link
+                  href={`/${locale}/projects`}
+                  className={`${focus} group border-ink/20 hover:border-ink/40 hover:bg-ink/[0.055] flex items-center justify-between gap-4 rounded-[12px] border border-dashed p-5 transition-[background-color,border-color] duration-300`}
+                >
+                  <div>
+                    <h3 className="font-serif text-[1.5rem] leading-tight tracking-[-0.01em]">
+                      {dict.work.all}
+                    </h3>
+                    <p className="text-ink/60 mt-1 text-[14px]">{dict.work.allHint}</p>
+                  </div>
+                  <span className="bg-ink text-paper group-hover:bg-clay-deep grid size-8 shrink-0 place-items-center rounded-[8px] transition-[background-color,rotate] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:rotate-45">
+                    <ArrowUpRight className="size-3.5" />
+                  </span>
+                </Link>
+              </Reveal>
+            </li>
           </ol>
         </section>
 

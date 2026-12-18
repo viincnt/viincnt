@@ -19,6 +19,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   }));
 
+  const projectPages = locales.map((locale) => ({
+    url: `${base}/${locale}/projects`,
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+    alternates: {
+      languages: {
+        ...Object.fromEntries(locales.map((l) => [htmlLang[l], `${base}/${l}/projects`])),
+        "x-default": `${base}/${defaultLocale}/projects`,
+      },
+    },
+  }));
+
   // /terms and /privacy are `noindex`, so they stay out of the sitemap.
-  return homePages;
+  return [...homePages, ...projectPages];
 }

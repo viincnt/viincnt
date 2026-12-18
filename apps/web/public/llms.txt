@@ -8,11 +8,13 @@ Vincent designs and builds software for the web, low-level systems and real-time
 
 - [Home (English)](https://viincnt.com/en): Introduction, selected work and contact
 - [Home (Português)](https://viincnt.com/pt): Same content in Brazilian Portuguese
+- [Projects](https://viincnt.com/en/projects): All projects
 - [Home (Français)](https://viincnt.com/fr): Same content in French
 
 ## Selected work
 
 - [RustyNail](https://github.com/viincnt/RustyNail): A kernel and userland for aarch64, written from scratch in Rust. Systems programming. In development.
+- [Silentium](https://usesilentium.vercel.app): A GPU-rendered terminal emulator in Rust that runs your own shell and draws it with GPUI. Systems programming. Stable.
 - [Singularity](https://github.com/viincnt/Singularity): Experimental temporal reconstruction for Minecraft's Vulkan renderer, using DLSS and MetalFX. Real-time graphics. In development.
 - [Deepslate Studios](https://deepslate.ch): Website for a team that builds Minecraft server plugins. Web. Live.
 
