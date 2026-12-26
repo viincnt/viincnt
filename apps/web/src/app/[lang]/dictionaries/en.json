@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Vincent Matthew — Product Engineer",
+    "description": "Product engineer building software for the web, low-level systems and real-time graphics."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "language": "Choose language",
+    "newTab": "opens in a new tab",
+    "home": "viincnt — Home"
+  },
+  "header": {
+    "contact": "Contact"
+  },
+  "hero": {
+    "dilation": {
+      "name": "Gargantua",
+      "rule": "1 h here = 7 y on Earth",
+      "here": "Here",
+      "earth": "Earth",
+      "morse": "Stay",
+      "honesty": "Honesty",
+      "humor": "Humor",
+      "docking": "Docking spin",
+      "romilly": "Romilly waited 23 y 4 m 8 d"
+    },
+    "name": "Vincent",
+    "role": "Product Engineer",
+    "lede": "I like making software. Talking about it, a little less.",
+    "status": "Available for new projects"
+  },
+  "elsewhere": {
+    "label": "Profiles"
+  },
+  "contact": {
+    "label": "Contact",
+    "titleStart": "Let’s work",
+    "titleEnd": "together."
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "label": "Error 404",
+    "title": "Page not found.",
+    "body": "The address may be mistyped, or the page no longer exists.",
+    "back": "Back to home"
+  },
+  "work": {
+    "label": "Selected work",
+    "soon": "Coming soon",
+    "soonHint": "Projects will be here shortly."
+  }
+}

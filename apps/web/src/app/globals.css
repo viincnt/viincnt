@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Dark only */
+@theme {
+  --color-paper: #0e0f11;
+  --color-night: #17181b;
+  --color-line: #26282d;
+  --color-ink: #ededeb;
+  --color-clay: #a9bccf;
+  --color-clay-deep: #c3d2e0;
+
+  --font-sans: var(--font-open-mono), ui-monospace, Menlo, monospace;
+  --font-mono: var(--font-open-mono), ui-monospace, Menlo, monospace;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  /* The cover is 100vw, which includes the scrollbar: clip the excess */
+  html,
+  body {
+    overflow-x: clip;
+  }
+}
+
+/* View transitions */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: 180ms ease-out both fade-out;
+}
+
+::view-transition-new(root) {
+  animation: 220ms ease-in both fade-in;
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}

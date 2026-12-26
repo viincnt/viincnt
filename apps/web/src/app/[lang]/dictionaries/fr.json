@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Vincent Matthew — Product Engineer",
+    "description": "Ingénieur produit qui conçoit des logiciels pour le web, les systèmes bas niveau et le rendu graphique en temps réel."
+  },
+  "a11y": {
+    "skip": "Aller au contenu",
+    "language": "Choisir la langue",
+    "newTab": "s’ouvre dans un nouvel onglet",
+    "home": "viincnt — Accueil"
+  },
+  "header": {
+    "contact": "Contact"
+  },
+  "hero": {
+    "dilation": {
+      "name": "Gargantua",
+      "rule": "1 h ici = 7 ans sur Terre",
+      "here": "Ici",
+      "earth": "Terre",
+      "morse": "Stay",
+      "honesty": "Honnêteté",
+      "humor": "Humour",
+      "docking": "Rotation d’amarrage",
+      "romilly": "Romilly a attendu 23 a 4 m 8 j"
+    },
+    "name": "Vincent",
+    "role": "Product Engineer",
+    "lede": "J’aime créer des logiciels. En parler, un peu moins.",
+    "status": "Disponible pour de nouveaux projets"
+  },
+  "elsewhere": {
+    "label": "Profils"
+  },
+  "contact": {
+    "label": "Contact",
+    "titleStart": "Travaillons",
+    "titleEnd": "ensemble."
+  },
+  "footer": {
+    "rights": "Tous droits réservés."
+  },
+  "notFound": {
+    "label": "Erreur 404",
+    "title": "Page introuvable.",
+    "body": "L’adresse est peut-être erronée, ou la page n’existe plus.",
+    "back": "Retour à l’accueil"
+  },
+  "work": {
+    "label": "Sélection de travaux",
+    "soon": "Bientôt disponible",
+    "soonHint": "Les projets arrivent bientôt."
+  }
+}

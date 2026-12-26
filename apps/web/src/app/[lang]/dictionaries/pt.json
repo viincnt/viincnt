@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Vicente Matheus — Product Engineer",
+    "description": "Engenheiro de produto criando software para web, sistemas de baixo nível e computação gráfica em tempo real."
+  },
+  "a11y": {
+    "skip": "Pular para o conteúdo",
+    "language": "Escolher idioma",
+    "newTab": "abre em uma nova aba",
+    "home": "viincnt — Início"
+  },
+  "header": {
+    "contact": "Contato"
+  },
+  "hero": {
+    "dilation": {
+      "name": "Gargantua",
+      "rule": "1 h aqui = 7 anos na Terra",
+      "here": "Aqui",
+      "earth": "Terra",
+      "morse": "Stay",
+      "honesty": "Honestidade",
+      "humor": "Humor",
+      "docking": "Giro de acoplagem",
+      "romilly": "Romilly esperou 23a 4m 8d"
+    },
+    "name": "Vicente",
+    "role": "Product Engineer",
+    "lede": "Gosto de fazer software. Falar sobre ele, um pouco menos.",
+    "status": "Disponível para novos projetos"
+  },
+  "elsewhere": {
+    "label": "Perfis"
+  },
+  "contact": {
+    "label": "Contato",
+    "titleStart": "Vamos trabalhar",
+    "titleEnd": "juntos."
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados."
+  },
+  "notFound": {
+    "label": "Erro 404",
+    "title": "Página não encontrada.",
+    "body": "O endereço pode estar incorreto, ou a página não existe mais.",
+    "back": "Voltar ao início"
+  },
+  "work": {
+    "label": "Trabalhos selecionados",
+    "soon": "Em breve",
+    "soonHint": "Os projetos estarão aqui em breve."
+  }
+}
