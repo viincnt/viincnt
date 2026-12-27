@@ -88,34 +88,34 @@ export default async function Page() {
                   copy={dict.hero.dilation}
                   className="bg-paper/75 absolute right-0 bottom-full z-10 mb-3 rounded-[4px] px-2 py-1.5 font-mono text-[10.5px] tracking-[0.06em] whitespace-nowrap uppercase"
                 />
-                <Reveal delay={0.8} eager>
-                  <nav aria-label={dict.elsewhere.label}>
-                    <ul className="flex gap-2">
-                      {socials.map(({ label, href, Icon }) => (
-                        <li key={label}>
-                          <a
-                            href={href}
-                            aria-label={label}
-                            title={label}
-                            target={href.startsWith("mailto:") ? undefined : "_blank"}
-                            rel="noreferrer"
-                            className={`${focus} border-ink/10 text-ink hover:border-ink hover:bg-ink hover:text-paper grid size-11 place-items-center rounded-[4px] border transition-[background-color,color,border-color,translate] duration-300 hover:-translate-y-0.5 active:translate-y-0`}
-                          >
-                            <Icon className="size-[18px]" />
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </nav>
-                </Reveal>
               </div>
             </div>
 
             <Reveal delay={0.65} eager className="mt-4">
-              <h1 id="name" className="font-serif text-5xl leading-none tracking-[-0.02em]">
-                {dict.hero.name}
-                <span className="text-clay">.</span>
-              </h1>
+              <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+                <h1 id="name" className="font-serif text-5xl leading-none tracking-[-0.02em]">
+                  {dict.hero.name}
+                  <span className="text-clay">.</span>
+                </h1>
+                <nav aria-label={dict.elsewhere.label}>
+                  <ul className="flex gap-2">
+                    {socials.map(({ label, href, Icon }) => (
+                      <li key={label}>
+                        <a
+                          href={href}
+                          aria-label={label}
+                          title={label}
+                          target={href.startsWith("mailto:") ? undefined : "_blank"}
+                          rel="noreferrer"
+                          className={`${focus} border-ink/10 text-ink hover:border-ink hover:bg-ink hover:text-paper grid size-11 place-items-center rounded-[4px] border transition-[background-color,color,border-color,translate] duration-300 hover:-translate-y-0.5 active:translate-y-0`}
+                        >
+                          <Icon className="size-[18px]" />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              </div>
               <p className="text-ink/60 mt-2 font-mono text-[11.5px] tracking-[0.06em] uppercase">
                 {dict.hero.role}
               </p>

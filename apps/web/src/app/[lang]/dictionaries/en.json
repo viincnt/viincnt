@@ -38,7 +38,9 @@
     "titleEnd": "together."
   },
   "footer": {
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "terms": "Terms",
+    "privacy": "Privacy"
   },
   "notFound": {
     "label": "Error 404",

@@ -38,7 +38,9 @@
     "titleEnd": "ensemble."
   },
   "footer": {
-    "rights": "Tous droits réservés."
+    "rights": "Tous droits réservés.",
+    "terms": "Conditions",
+    "privacy": "Confidentialité"
   },
   "notFound": {
     "label": "Erreur 404",

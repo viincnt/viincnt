@@ -48,11 +48,17 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
         © <CurrentYear /> viincnt &middot; {dict.footer.rights}
       </Link>
       <div className="flex items-center gap-4">
-        <Link href="/en/terms" className={`${focus} hover:text-ink rounded transition-colors`}>
-          Terms
+        <Link
+          href={`/${locale}/terms`}
+          className={`${focus} hover:text-ink rounded transition-colors`}
+        >
+          {dict.footer.terms}
         </Link>
-        <Link href="/en/privacy" className={`${focus} hover:text-ink rounded transition-colors`}>
-          Privacy
+        <Link
+          href={`/${locale}/privacy`}
+          className={`${focus} hover:text-ink rounded transition-colors`}
+        >
+          {dict.footer.privacy}
         </Link>
       </div>
     </footer>

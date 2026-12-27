@@ -38,7 +38,9 @@
     "titleEnd": "juntos."
   },
   "footer": {
-    "rights": "Todos os direitos reservados."
+    "rights": "Todos os direitos reservados.",
+    "terms": "Termos",
+    "privacy": "Privacidade"
   },
   "notFound": {
     "label": "Erro 404",
